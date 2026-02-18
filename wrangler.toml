@@ -1,0 +1,23 @@
+name = "multi-sync-planner"
+main = "src/index.ts"
+compatibility_date = "2023-12-01"
+
+[env.development]
+account_id = "your-account-id-here"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "multi-sync-planner-db"
+database_id = "a5199790-c54e-481b-94f2-02c43a6f725c"
+
+[[kv_namespaces]]
+binding = "TASKS_KV"
+id = "ee05135ed3ea46868efc8fa0ad78f410"
+
+
+
+[vars]
+ADMIN_USERNAME = "admin"
+ADMIN_PASSWORD = "admin123"
+GOTIFY_URL = "1"
+GOTIFY_TOKEN = "1"
